@@ -1,0 +1,15 @@
+Sample images
+
+doc-*.jpg
+  Specimen documents with sample data. They do not belong to real people.
+
+selfie-sample.jpg
+  "SXSW 2024 - Dev Patel 2 (cropped)" by Ariela Ortiz Barrantes, CC BY-SA 4.0,
+  resized for the web. This adapted file is shared under the same license as the original.
+  https://commons.wikimedia.org/wiki/File:SXSW_2024_-_Dev_Patel_2_(cropped).jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+  It is used only to demonstrate POST /verify. It does not show the holder of any sample
+  document, so the face match check fails with the samples: use your own document and selfie
+  to see a pass. The person shown is not affiliated with and does not endorse Veristack.
+  The MIT license of this repository does not apply to this photo.

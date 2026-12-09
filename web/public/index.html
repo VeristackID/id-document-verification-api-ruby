@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Veristack document demo</title>
+<link rel="stylesheet" href="common.css" />
+<style>
+  main > section.active { grid-template-columns: minmax(280px, 340px) 1fr; }
+  .docsamples { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
+  .docsamples button { text-align: left; border: 1px solid var(--line); background: #fff; border-radius: 7px; padding: 6px 10px; cursor: pointer; font: inherit; font-size: 13px; }
+  .docsamples button:hover { border-color: var(--accent); }
+  .pages { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .pages img { max-height: 160px; max-width: 100%; border-radius: 8px; border: 1px solid var(--line); }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; margin-top: 4px; min-width: 120px; }
+  .bar i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+  .bar.bad i { background: var(--bad); }
+  .check { display: inline-block; min-width: 44px; font-weight: 700; }
+  .check.pass { color: #1d7a45; } .check.fail { color: var(--bad); } .check.skip { color: var(--muted); }
+  .toggle { display: flex; gap: 8px; align-items: center; font-weight: 400; }
+  .toggle input { margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Veristack | Document</h1>
+  <span>ID reading (printed zone, MRZ, barcode), document liveness and one-call identity verification. The browser calls a local proxy that adds your API key.</span>
+</header>
+
+<nav id="tabs">
+  <button data-tab="read" class="active">Read document</button>
+  <button data-tab="liveness">Document liveness</button>
+  <button data-tab="verify">Verify identity</button>
+</nav>
+
+<main>
+  <!-- Read -->
+  <section id="read" class="active">
+    <form class="card" id="read-form">
+      <h2>Read document</h2>
+      <p class="hint"><code class="ep">POST /documents/read</code> Recognise the ID and read its printed fields, MRZ and barcode.</p>
+      <label>Front <small>front of an ID, or a passport photo page</small></label>
+      <input type="file" name="front" accept="image/*" required />
+      <label>Back <small>optional</small></label>
+      <input type="file" name="back" accept="image/*" />
+      <label>Sample documents</label>
+      <div class="docsamples" data-sides="front,back"></div>
+      <button class="btn">Read document</button>
+    </form>
+    <div class="card" id="read-out"><p class="hint">Upload a document photo, or pick a sample.</p></div>
+  </section>
+
+  <!-- Liveness -->
+  <section id="liveness">
+    <form class="card" id="liveness-form">
+      <h2>Document liveness</h2>
+      <p class="hint"><code class="ep">POST /documents/liveness</code> Is this a genuine original, or a printed copy, a screen replay or a swapped portrait? One image.</p>
+      <label>Document photo</label>
+      <input type="file" name="image" accept="image/*" required />
+      <label>Sample documents</label>
+      <div class="docsamples" data-sides="image" data-single="1"></div>
+      <button class="btn">Check document</button>
+    </form>
+    <div class="card" id="liveness-out"><p class="hint">Upload a document photo, or pick a sample.</p></div>
+  </section>
+
+  <!-- Verify -->
+  <section id="verify">
+    <form class="card" id="verify-form">
+      <h2>Verify identity</h2>
+      <p class="hint"><code class="ep">POST /verify</code> One call: read the ID, check the selfie is a live person and match it to the photo on the ID.</p>
+      <label>ID front</label>
+      <input type="file" name="document_front" accept="image/*" required />
+      <label>ID back <small>optional</small></label>
+      <input type="file" name="document_back" accept="image/*" />
+      <label>Selfie</label>
+      <input type="file" name="selfie" accept="image/*" required />
+      <label>Sample documents</label>
+      <div class="docsamples" data-sides="document_front,document_back" data-selfie="1"></div>
+      <label class="toggle"><input type="checkbox" name="check_document_liveness" /> Also check document liveness</label>
+      <button class="btn">Verify identity</button>
+    </form>
+    <div class="card" id="verify-out"><p class="hint">Upload an ID and a selfie of its holder. The sample selfie is not the holder of the sample documents, so its face match fails.</p></div>
+  </section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
