@@ -1,6 +1,6 @@
 # ID document verification API client for Ruby: OCR, MRZ and barcode reading, document liveness and ID + selfie check
 
-[![CI](https://github.com/veristack-id/id-document-verification-api-ruby/actions/workflows/ci.yml/badge.svg)](https://github.com/veristack-id/id-document-verification-api-ruby/actions/workflows/ci.yml)
+[![CI](https://github.com/VeristackID/id-document-verification-api-ruby/actions/workflows/ci.yml/badge.svg)](https://github.com/VeristackID/id-document-verification-api-ruby/actions/workflows/ci.yml)
 ![Ruby 3.0+](https://img.shields.io/badge/ruby-%3E%3D3.0-CC342D?logo=ruby&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![API docs](https://img.shields.io/badge/docs-veristack.id-155737)](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=id-document-verification-api-ruby&utm_content=badge#document)
@@ -9,7 +9,7 @@
 
 Ruby 3.0+ client and runnable scripts for the [Veristack ID document recognition API](https://veristack.id/apis/id-document-recognition?utm_source=github&utm_medium=readme&utm_campaign=id-document-verification-api-ruby&utm_content=intro), built on the standard library (`net/http`, no gems for the client). A local browser demo is included. `read_document` recognises passports, ID cards and driver's licenses and returns the printed fields, MRZ and barcode data. `document_liveness` checks that a document is a genuine original (not a printed copy, screen replay or swapped portrait). `verify_identity` does it all in one call: read the ID, check the selfie is live and match it to the portrait. Includes a batch example that writes a CSV.
 
-Looking for another language? See [id-document-verification-api-javascript](https://github.com/veristack-id/id-document-verification-api-javascript), [id-document-verification-api-python](https://github.com/veristack-id/id-document-verification-api-python) and [id-document-verification-api-go](https://github.com/veristack-id/id-document-verification-api-go).
+Looking for another language? See [id-document-verification-api-javascript](https://github.com/VeristackID/id-document-verification-api-javascript), [id-document-verification-api-python](https://github.com/VeristackID/id-document-verification-api-python) and [id-document-verification-api-go](https://github.com/VeristackID/id-document-verification-api-go).
 
 **[API reference](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=id-document-verification-api-ruby&utm_content=quicklinks#document)** |
 **[Try it in the browser](https://veristack.id/playground?utm_source=github&utm_medium=readme&utm_campaign=id-document-verification-api-ruby&utm_content=quicklinks)** |
@@ -116,11 +116,11 @@ Yes. `POST /verify` reads the ID, checks the selfie is live and matches it to th
 
 | API | JavaScript | Python | Go | Ruby |
 |---|---|---|---|---|
-| Face recognition | [JavaScript](https://github.com/veristack-id/face-recognition-api-javascript) | [Python](https://github.com/veristack-id/face-recognition-api-python) | [Go](https://github.com/veristack-id/face-recognition-api-go) | [Ruby](https://github.com/veristack-id/face-recognition-api-ruby) |
-| Face liveness | [JavaScript](https://github.com/veristack-id/face-liveness-api-javascript) | [Python](https://github.com/veristack-id/face-liveness-api-python) | [Go](https://github.com/veristack-id/face-liveness-api-go) | [Ruby](https://github.com/veristack-id/face-liveness-api-ruby) |
-| ID document verification | [JavaScript](https://github.com/veristack-id/id-document-verification-api-javascript) | [Python](https://github.com/veristack-id/id-document-verification-api-python) | [Go](https://github.com/veristack-id/id-document-verification-api-go) | **this repo** |
-| Document liveness | [JavaScript](https://github.com/veristack-id/document-liveness-api-javascript) | [Python](https://github.com/veristack-id/document-liveness-api-python) | [Go](https://github.com/veristack-id/document-liveness-api-go) | [Ruby](https://github.com/veristack-id/document-liveness-api-ruby) |
-| Synthetic test documents | [JavaScript](https://github.com/veristack-id/synthetic-test-documents-api-javascript) | [Python](https://github.com/veristack-id/synthetic-test-documents-api-python) | [Go](https://github.com/veristack-id/synthetic-test-documents-api-go) | [Ruby](https://github.com/veristack-id/synthetic-test-documents-api-ruby) |
+| Face recognition | [JavaScript](https://github.com/VeristackID/face-recognition-api-javascript) | [Python](https://github.com/VeristackID/face-recognition-api-python) | [Go](https://github.com/VeristackID/face-recognition-api-go) | [Ruby](https://github.com/VeristackID/face-recognition-api-ruby) |
+| Face liveness | [JavaScript](https://github.com/VeristackID/face-liveness-api-javascript) | [Python](https://github.com/VeristackID/face-liveness-api-python) | [Go](https://github.com/VeristackID/face-liveness-api-go) | [Ruby](https://github.com/VeristackID/face-liveness-api-ruby) |
+| ID document verification | [JavaScript](https://github.com/VeristackID/id-document-verification-api-javascript) | [Python](https://github.com/VeristackID/id-document-verification-api-python) | [Go](https://github.com/VeristackID/id-document-verification-api-go) | **this repo** |
+| Document liveness | [JavaScript](https://github.com/VeristackID/document-liveness-api-javascript) | [Python](https://github.com/VeristackID/document-liveness-api-python) | [Go](https://github.com/VeristackID/document-liveness-api-go) | [Ruby](https://github.com/VeristackID/document-liveness-api-ruby) |
+| Synthetic test documents | [JavaScript](https://github.com/VeristackID/synthetic-test-documents-api-javascript) | [Python](https://github.com/VeristackID/synthetic-test-documents-api-python) | [Go](https://github.com/VeristackID/synthetic-test-documents-api-go) | [Ruby](https://github.com/VeristackID/synthetic-test-documents-api-ruby) |
 
 ## About Veristack
 
